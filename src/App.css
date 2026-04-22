@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  min-height: 100vh;
+  color: white;
+}
+
+/* Page container */
+.container {
+  width: 380px;
+  margin: auto;
+  padding: 30px;
+  margin-top: 100px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #ddd;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Text */
+p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Strong text */
+strong {
+  color: #ffeaa7;
+}
+
+/* Navbar spacing fix */
+body {
+  padding-top: 60px;
+}
+
+/* Navbar override (for inline styles support) */
+nav {
+  backdrop-filter: blur(10px);
+}
+
+/* Loading text */
+.loading {
+  opacity: 0.7;
+}
+
+/* Mobile responsive */
+@media (max-width: 420px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+}
